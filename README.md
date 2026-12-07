@@ -132,6 +132,18 @@ sleep 30                # Ctrl+C gives 0x82
 
 More codes and their meaning in [docs/exit-codes.md](docs/exit-codes.md).
 
+## Examples
+
+| Command | Result |
+|---|---|
+| `true` | ![](screenshots/screenshot-3.png) |
+| `false` | ![](screenshots/screenshot-4.png) |
+| `commandthatdoesnotexist` | ![](screenshots/screenshot-5.png) |
+| `bash -c 'exit 42'` | ![](screenshots/screenshot-6.png) |
+| `sleep 30`, then Ctrl+C | ![](screenshots/screenshot-7.png) |
+| `export TARGET=10.10.11.5` | ![](screenshots/screenshot-8.png) |
+| Creating a `tun0` interface | ![](screenshots/screenshot-9.png) |
+
 ## Notes
 
 - Tested with Starship 1.27.0 and bash on Arch Linux.
